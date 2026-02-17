@@ -156,6 +156,8 @@ python -m Topsis_Main example_data.csv "2.3,1.7,3.1,0.9,2.6" "+,-,+,-,+" output.
 
 > 🚀 **[Launch the Live Web App](https://topsisassignment-hebhatunxspobrx3nzxuip.streamlit.app/)**
 
+> <img width="1430" height="712" alt="image" src="https://github.com/user-attachments/assets/b2a9bb6a-4aba-45ce-bd2b-07d7f9857684" />
+
 ---
 
 ## 📁 Repository Structure
